@@ -1,0 +1,11 @@
+# Python 3.12; для PySpark потрібна JDK 17 або новіша (перевірено на 25)
+duckdb==2.0.1
+polars==2.2.0
+pyspark==4.3.0
+pandas==2.3.3
+numpy==2.5.5
+pyarrow==26.0.1
+psutil==7.2.2
+jupyter==1.1.1
+nbconvert==7.18.0
+ipykernel==7.4.0
